@@ -1,0 +1,54 @@
+# Privacy Policy for QR Scanner Advanced
+
+**Effective Date**: `[EFFECTIVE_DATE]`  
+**Developer**: `[YOUR_DEVELOPER_NAME]`  
+**Contact Email**: `[YOUR_SUPPORT_EMAIL]`  
+**Application ID**: `com.scanner.qrscanneradvanced`
+
+---
+
+## 1. Overview
+
+QR Scanner Advanced is an on-device QR code, barcode, and OCR text scanner and QR code generator. We respect your privacy and designed the app so that scanning, entity extraction, and QR code generation happen locally on your device without requiring an account or developer-operated backend servers.
+
+## 2. Information Processed by the App
+
+### Camera & Photos
+- **Camera (`CAMERA`)**: Used solely to scan QR codes and barcodes in real time and to capture photos for on-device OCR text recognition when you choose to take a photo. Camera frames are processed in memory and are not uploaded to our servers. Temporary OCR capture files are stored in the app's private cache directory and automatically deleted after scanning or cancellation.
+- **Gallery & Shared Images**: When you pick an image from your gallery or share an image to the app, only the selected image URI is read locally to decode barcodes or extract text.
+
+### Scan History & Preferences (Local Storage)
+- If **Save Scan History** is enabled (default: on), decoded scan results (such as category, title, subtitle, raw payload, format label, timestamp, and favorite flag) and your app preferences (vibration, auto-copy, auto-save, theme mode) are saved locally on your device using Jetpack DataStore (`qr_scanner_advanced_prefs.preferences_pb`).
+- If Android Auto Backup / device transfer is enabled on your device, Android may back up this preference file to your personal Google account backup according to Android's backup settings (`backup_rules.xml` / `data_extraction_rules.xml`).
+
+### Wi-Fi Credentials & Clipboard
+- When you scan a Wi-Fi QR code or a printed router label, credentials are used only on your device to initiate connection via Android's system Wi-Fi APIs (`Settings.ACTION_WIFI_ADD_NETWORKS` on Android 11+, `WifiNetworkSpecifier` on Android 10) or when you tap **Join Wi-Fi** / **Copy Password**.
+- When copying Wi-Fi passwords to the system clipboard, the app flags the clip as sensitive (`IS_SENSITIVE`) so Android 13+ hides the password in the system clipboard overlay.
+
+### Generated QR Images
+- QR codes you create for Wi-Fi, URLs, or text are generated locally on your device. If you tap **Share QR Image**, a PNG is temporarily cached in `cacheDir/shared_qr` and shared only with the target app you choose via Android's share sheet.
+
+## 3. Third-Party Libraries & Services
+
+QR Scanner Advanced uses **Google ML Kit** (`barcode-scanning` and `text-recognition` bundled on-device models) to decode barcodes and recognize Latin text locally without sending image data to developer servers. Google ML Kit / Google Play Services components may collect limited, non-personal diagnostic and library-performance metrics in accordance with Google's privacy policy:  
+https://policies.google.com/privacy
+
+The app does **not** include third-party advertising SDKs or analytics trackers operated by us.
+
+## 4. Data Retention & Deletion
+
+- You can disable **Save Scan History** at any time in **Scanner Settings**.
+- You can delete individual items from the **History** tab or tap **Clear All** to permanently erase all saved scans from your device.
+- Uninstalling the app removes all local app data and cached files from your device.
+
+## 5. Children's Privacy
+
+QR Scanner Advanced is a general-purpose utility app and does not knowingly collect personal information from children under 13 (or the applicable age in your jurisdiction).
+
+## 6. Changes to This Policy
+
+We may update this Privacy Policy from time to time. Any updates will be reflected by updating the Effective Date at the top of this page.
+
+## 7. Contact Us
+
+If you have any questions about this Privacy Policy, please contact `[YOUR_DEVELOPER_NAME]` at `[YOUR_SUPPORT_EMAIL]`.
