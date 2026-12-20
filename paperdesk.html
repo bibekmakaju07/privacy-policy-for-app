@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — PaperDesk — Offline PDF Reader</title>
+  <style>
+    :root {
+      --bg: #f4f7fa;
+      --card: #ffffff;
+      --accent-start: #16324f;
+      --accent-end: #1e5c7a;
+      --accent: #1e5c7a;
+      --accent-soft: #e7f2f7;
+      --text: #162636;
+      --muted: #526577;
+      --border: #dde6ee;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      background: linear-gradient(135deg, var(--accent-start), var(--accent-end));
+      color: #ffffff;
+      padding: 40px 20px 36px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0 0 8px;
+      font-size: 30px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    header p {
+      margin: 0;
+      font-size: 15px;
+      opacity: 0.92;
+    }
+    main {
+      max-width: 760px;
+      margin: -20px auto 40px;
+      padding: 0 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 24px;
+      box-shadow: 0 4px 16px rgba(15, 27, 38, 0.04);
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      color: var(--accent-start);
+    }
+    p, li {
+      margin: 0 0 10px;
+      font-size: 15px;
+      color: var(--text);
+    }
+    p:last-child, ul:last-child, li:last-child {
+      margin-bottom: 0;
+    }
+    ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 13.5px;
+      background: var(--accent-soft);
+      color: var(--accent-start);
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+    .highlight {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 12px 14px;
+      border-radius: 8px;
+      margin-top: 10px;
+      font-size: 14.5px;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13.5px;
+      padding: 8px 16px 32px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Privacy Policy</h1>
+    <p>PaperDesk — Offline PDF Reader &middot; Effective Date: December 20, 2026</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>1. Overview</h2>
+      <p>
+        This Privacy Policy explains how <strong>PaperDesk — Offline PDF Reader</strong>
+        (package name: <code>com.bibekmakaju.paperdesk</code>), developed by
+        <strong>ByteCodeCraft</strong>, handles your information.
+      </p>
+      <div class="highlight">
+        <strong>100% Offline &amp; Zero Data Collection:</strong> PaperDesk does not collect,
+        store on external servers, or share any personal data. The app does not even request
+        Android's <code>INTERNET</code> permission.
+      </div>
+    </section>
+
+    <section>
+      <h2>2. Information Stored Locally on Your Device</h2>
+      <p>
+        All files and content you create or open in PaperDesk remain strictly on your device:
+      </p>
+      <ul>
+        <li>PDFs, Word, PowerPoint, Excel, CSV, Markdown, OPML, and text documents you open or edit.</li>
+        <li>Notes, to-do lists, mind maps, folders, bookmarks, signatures, and voice memos you create.</li>
+        <li>Photos you scan or import, and text recognition (OCR) output processed on-device using bundled models.</li>
+        <li>App preferences (theme, font, wallpaper, language, and recent file shortcuts).</li>
+      </ul>
+      <p>
+        PaperDesk has no accounts, no sign-in, no cloud sync, no advertising SDKs, no analytics,
+        and no crash-reporting SDKs.
+      </p>
+    </section>
+
+    <section>
+      <h2>3. Permissions, Ads &amp; Third-Party Services</h2>
+      <p>PaperDesk contains <strong>no ads</strong> and integrates <strong>no third-party tracking services</strong>. Permissions are used solely for on-device features:</p>
+      <ul>
+        <li><strong>Files &amp; Folders (System Picker / MediaStore):</strong> Reads only the files you open or folders you explicitly choose. Exported images are saved to <code>Pictures/PaperDesk</code> only when you export them.</li>
+        <li><strong>Camera (<code>CAMERA</code>):</strong> Used only while scanning documents, taking photos, or scanning QR codes. Images stay on your device.</li>
+        <li><strong>Microphone (<code>RECORD_AUDIO</code>):</strong> Used only while recording voice memos or voice comments. Audio stays on your device.</li>
+        <li><strong>Biometric Authentication (<code>USE_BIOMETRIC</code>):</strong> Used only if you enable App Lock or locked notes. Verification is handled by Android; PaperDesk never accesses or stores biometric data or your PIN.</li>
+        <li><strong>Foreground Service &mdash; Media Playback (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>):</strong> Used only to keep Read Aloud or local voice memo playback running in the background with a media notification.</li>
+        <li><strong>Vibration (<code>VIBRATE</code>):</strong> Used only for optional UI haptics.</li>
+      </ul>
+      <p>
+        When you explicitly share or print a file, Android passes it directly to the app or service you select. External links (such as open-source license repositories) open in your browser only when you tap them.
+      </p>
+    </section>
+
+    <section>
+      <h2>4. Data Retention &amp; Deletion</h2>
+      <p>
+        Because we do not operate any servers or collect your data, all data is stored solely on your device. You can delete individual items inside PaperDesk at any time, or remove all app data completely by clearing app storage in Android Settings or uninstalling the app.
+      </p>
+    </section>
+
+    <section>
+      <h2>5. Children's Privacy</h2>
+      <p>
+        PaperDesk does not collect personal data from anyone, including children under the age of 13.
+      </p>
+    </section>
+
+    <section>
+      <h2>6. Changes to This Policy</h2>
+      <p>
+        If a future version changes any privacy practice or permission, we will update this page and its effective date accordingly.
+      </p>
+    </section>
+
+    <section>
+      <h2>7. Contact Us</h2>
+      <p>
+        If you have any questions or concerns about this Privacy Policy, please contact
+        <strong>ByteCodeCraft</strong> at:
+        <a href="mailto:bibekmakaju@gmail.com">bibekmakaju@gmail.com</a>
+      </p>
+      <p>
+        Open-source attributions (including Artefact, PdfCraft, and Kyant0's backdrop library,
+        MIT / Apache-2.0) are available inside the app under <strong>Settings &rarr; Licenses</strong>.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 PaperDesk — Offline PDF Reader (ByteCodeCraft). All rights reserved.
+  </footer>
+</body>
+</html>
